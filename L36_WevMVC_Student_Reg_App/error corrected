@@ -1,0 +1,29 @@
+
+\ye hmko rakhna hi padega
+
+spring.datasource.url=jdbc:h2:file:C:/Users/akash/test;AUTO_SERVER=TRUE;AUTO_SERVER_PORT=9091;IFEXISTS=FALSE
+
+
+
+---> ek brr ye create krne ke baad ye v use krr skate h 
+
+spring.application.name=L36_WevMVC_Student_Reg_App
+spring.mvc.view.prefix=/views/
+spring.mvc.view.suffix=.jsp
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.username=sa
+spring.datasource.password=
+spring.datasource.driver-class-name=org.h2.Driver
+
+
+ye file banega
+
+C://User/akash/test.mv
+
+
+ye dena hoga
+spring.jpa.hibernate.ddl-auto=update
+
+spring.h2.console.path=/h2-console
+spring.h2.console.enabled=true
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
