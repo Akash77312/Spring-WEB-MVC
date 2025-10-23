@@ -1,8 +1,17 @@
 package in.akash.binding;
 
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+
 public class Product {
+	@NotNull(message = "Id is required")
 	private Integer pid;
+	
+	@NotNull
+	@Size(min = 3, max = 10)
 	private String pname;
+	
+	@NotNull
 	private Double price;
 	
 	public Integer getPid() {
